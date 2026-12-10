@@ -2,7 +2,30 @@
 
 The screens of the Party checks module of [Eolent](https://github.com/eolent/eolent): the checks of the VAT and registration numbers of companies with the EU's VIES and the Czech ARES. An add-on module, released together with the .NET module [eolent-party-checks-dotnet](https://github.com/eolent/eolent-party-checks-dotnet) and with the same version.
 
-Under construction: this version has the typed client of the backend; the screens follow.
+Not released yet. The backend needs the Party checks module (`Eolent.PartyChecks`) next to Parties. No register is called until a tenant names one in the setting `PartyChecks.Providers`.
+
+## How it appears in an application
+
+```tsx
+import { CompanySectionsProvider } from "@eolent/parties";
+import {
+  createPartyChecksClient,
+  PartyChecksClientProvider,
+  partyChecksCompanySection,
+  partyChecksMessages,
+  partyChecksModule,
+} from "@eolent/party-checks";
+
+const partyChecksClient = createPartyChecksClient(options); // the options of createClient of @eolent/api-client
+registry.register(partyChecksModule());
+catalog.register("party-checks", partyChecksMessages);
+// around the <Shell>:
+// <PartyChecksClientProvider client={partyChecksClient}>
+//   <CompanySectionsProvider sections={[partyChecksCompanySection]}>
+```
+
+- The menu gets _Party checks_ in the directory group: the checks of the tenant, newest first, with a filter on the result.
+- The company screen of `@eolent/parties` gets a _Checks_ tab: the newest result of each register and _Check now_. It needs a release of `@eolent/parties` that has `CompanySectionsProvider`.
 
 ## API
 
@@ -18,5 +41,12 @@ Under construction: this version has the typed client of the backend; the screen
 - `MissingClientError` (class): Thrown when a screen of the module is used without its client.
 - `PartyChecksClientProvider` (function): Gives the screens of the module the client of the backend.
 - `useClient` (function): The client of the nearest provider.
+- `PartyChecksPage` (function): The checks of the tenant, newest first, with a filter on the result.
+- `partyChecksMessages` (value): The texts of the screens, by culture; every key starts with `party-checks.`.
+- `partyChecksModule` (function): The frontend module: the route `/party-checks` and its menu entry.
+- `CompanyPartyChecks` (function): The checks of one company, with _Check now_.
+- `partyChecksCompanySection` (value): The same as a section for `CompanySectionsProvider` of `@eolent/parties`.
+- `PartyCheckResponse` (type): A check as the API shows it.
+- `CompanyChecksResponse` (type): The newest check of a company per register, and the registers a check started now would ask.
 
 Source and documentation: https://github.com/eolent/eolent-party-checks-react. Licence: Apache-2.0.

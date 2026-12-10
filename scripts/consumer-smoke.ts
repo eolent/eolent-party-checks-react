@@ -37,11 +37,22 @@ run("npm", [
 mkdirSync(join(project, "src"));
 writeFileSync(
   join(project, "src", "index.ts"),
-  `import { createPartyChecksClient, PartyChecksClientProvider } from "@eolent/party-checks";
+  `import { createModuleRegistry } from "@eolent/core";
+import { createMessageCatalog } from "@eolent/shell/data";
+import {
+  createPartyChecksClient,
+  PartyChecksClientProvider,
+  partyChecksCompanySection,
+  partyChecksMessages,
+  partyChecksModule,
+} from "@eolent/party-checks";
 import type { PartyChecksClient } from "@eolent/party-checks";
 
 const client: PartyChecksClient = createPartyChecksClient({ baseUrl: "https://api.example.com" });
-export const used = [client, PartyChecksClientProvider];
+const registry = createModuleRegistry();
+registry.register(partyChecksModule());
+createMessageCatalog().register("party-checks", partyChecksMessages);
+export const used = [client, PartyChecksClientProvider, partyChecksCompanySection];
 `,
 );
 writeFileSync(
