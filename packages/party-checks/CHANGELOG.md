@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2.0-alpha.9
+
+**First release.** Install `@eolent/party-checks` `0.2.0-alpha.9` with the backend `Eolent.PartyChecks` `0.2.0-alpha.9`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.9`).
+
 ### Added
 
 - The screens: `partyChecksModule` (the list of checks with a filter on the result), `partyChecksCompanySection` (the checks of a company on the company screen, with _Check now_) and their texts in English and Czech.
