@@ -2,9 +2,9 @@
 
 ## Unreleased
 
-## 0.2.0-alpha.9
+## 0.2.0-alpha.15
 
-**First release.** Install `@eolent/party-checks` `0.2.0-alpha.9` with the backend `Eolent.PartyChecks` `0.2.0-alpha.9`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.9`).
+**First release.** Install `@eolent/party-checks` `0.2.0-alpha.15` with the backend `Eolent.PartyChecks` `0.2.0-alpha.15`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.15`). There is nothing to upgrade from.
 
 ### Added
 

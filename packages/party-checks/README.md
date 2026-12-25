@@ -2,7 +2,7 @@
 
 The screens of the Party checks module of [Eolent](https://github.com/eolent/eolent): the checks of the VAT and registration numbers of companies with the EU's VIES and the Czech ARES. An add-on module, released together with the .NET module [eolent-party-checks-dotnet](https://github.com/eolent/eolent-party-checks-dotnet) and with the same version.
 
-Not released yet. The backend needs the Party checks module (`Eolent.PartyChecks`) next to Parties. No register is called until a tenant names one in the setting `PartyChecks.Providers`.
+First released as `0.2.0-alpha.15`, with the kit's version (one version for all of Eolent, hub ADR 0024); see the [CHANGELOG](CHANGELOG.md). Install it with the backend `Eolent.PartyChecks` of the same version. The backend needs the Party checks module (`Eolent.PartyChecks`) next to Parties. No register is called until a tenant names one in the setting `PartyChecks.Providers`.
 
 ## How it appears in an application
 

@@ -1,6 +1,6 @@
 {
   "name": "@eolent/party-checks",
-  "version": "0.2.0-alpha.9",
+  "version": "0.2.0-alpha.15",
   "description": "The Party checks screens of Eolent: the checks of a company on the company screen and the list of checks, as a frontend module for the shell. An add-on module, released with eolent-party-checks-dotnet.",
   "license": "Apache-2.0",
   "repository": {
