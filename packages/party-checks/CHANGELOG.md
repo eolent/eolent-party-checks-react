@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.2.0-alpha.16
+
+**Upgrade from `0.2.0-alpha.15`:** raise `@eolent/party-checks` to `0.2.0-alpha.16` together with the kit (`0.2.0-alpha.16`) and the backend `Eolent.PartyChecks` `0.2.0-alpha.16`. Nothing in the package changed: the version was raised with the others (one version for all of Eolent, hub ADR 0024). The peer range of the kit is unchanged, `>=0.2.0-alpha.7 <0.3.0`; the package is built and tested against `0.2.0-alpha.16`. The OpenAPI description did not change.
+
 ## 0.2.0-alpha.15
 
 **First release.** Install `@eolent/party-checks` `0.2.0-alpha.15` with the backend `Eolent.PartyChecks` `0.2.0-alpha.15`, on the kit `>=0.2.0-alpha.7 <0.3.0` (built and tested against `0.2.0-alpha.15`). There is nothing to upgrade from.
