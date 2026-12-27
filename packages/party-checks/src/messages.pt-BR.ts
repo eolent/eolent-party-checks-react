@@ -1,8 +1,8 @@
 // Brazilian Portuguese texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
 const messages: Readonly<Record<string, string>> = {
-  "party-checks.menu.checks": "Verificações de partes",
+  "party-checks.menu.checks": "Party checks",
   "party-checks.tab": "Verificações",
-  "party-checks.title": "Verificações de partes",
+  "party-checks.title": "Party checks",
   "party-checks.checkNow": "Verificar agora",
   "party-checks.none": "Esta empresa ainda não foi verificada.",
   "party-checks.list.none": "Nenhuma empresa foi verificada ainda.",

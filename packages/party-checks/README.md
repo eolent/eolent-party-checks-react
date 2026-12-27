@@ -18,7 +18,7 @@ import {
 
 const partyChecksClient = createPartyChecksClient(options); // the options of createClient of @eolent/api-client
 registry.register(partyChecksModule());
-catalog.register("party-checks", { ...partyChecksLanguages, partyChecksMessages, ...partyChecksLanguages });
+catalog.register("party-checks", { ...partyChecksMessages, ...partyChecksLanguages });
 // around the <Shell>:
 // <PartyChecksClientProvider client={partyChecksClient}>
 //   <CompanySectionsProvider sections={[partyChecksCompanySection]}>

@@ -1,6 +1,6 @@
 import type { ModuleMessages } from "@eolent/shell/data";
 
-/** The texts of the Party checks screens, by culture; every key starts with `party-checks.` (register them with `createMessageCatalog().register("party-checks", partyChecksMessages)`). */
+/** The texts of the Party checks screens, by culture; every key starts with `party-checks.` (register them with `createMessageCatalog().register("party-checks", { ...partyChecksMessages, ...partyChecksLanguages })`). */
 export const partyChecksMessages: Readonly<Record<string, Readonly<Record<string, string>>>> = {
   en: {
     "party-checks.menu.checks": "Party checks",

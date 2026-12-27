@@ -1,8 +1,8 @@
 // Slovak texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
 const messages: Readonly<Record<string, string>> = {
-  "party-checks.menu.checks": "Kontroly Parties",
+  "party-checks.menu.checks": "Party checks",
   "party-checks.tab": "Kontroly",
-  "party-checks.title": "Kontroly Parties",
+  "party-checks.title": "Party checks",
   "party-checks.checkNow": "Skontrolovať teraz",
   "party-checks.none": "Táto firma zatiaľ nebola skontrolovaná.",
   "party-checks.list.none": "Zatiaľ nebola skontrolovaná žiadna firma.",
