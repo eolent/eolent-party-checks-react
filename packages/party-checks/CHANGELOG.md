@@ -16,6 +16,7 @@
 
 ### Other changes
 
+- The lock file follows the kit's `0.2.0-alpha.18`, whose `@eolent/shell` depends on `intl-messageformat` `12.2.2` (it was `12.2.1`); the package itself has no runtime dependency on it.
 - Release workflow: an alpha goes to the npm dist-tag `latest` while no stable version of the package exists, as the kit's workflow does (a placeholder such as `0.0.0-reserve.0` is not stable).
 
 ## 0.2.0-alpha.17
