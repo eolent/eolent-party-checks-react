@@ -1,0 +1,35 @@
+// Japanese texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Party checks",
+  "party-checks.tab": "チェック",
+  "party-checks.title": "Party checks",
+  "party-checks.checkNow": "今すぐチェック",
+  "party-checks.none": "この会社はまだチェックされていません。",
+  "party-checks.list.none": "チェックされた会社はまだありません。",
+  "party-checks.empty": "表示するものはありません",
+  "party-checks.nothingToCheck":
+    "現在チェックするものはありません。有効な登録簿がないか、この会社の番号に該当する登録簿がないか、会社が有効ではありません。",
+  "party-checks.more": "さらに表示",
+  "party-checks.filter.clear": "フィルターをクリア",
+  "party-checks.field.company": "会社",
+  "party-checks.field.provider": "登録簿",
+  "party-checks.field.result": "結果",
+  "party-checks.field.number": "番号",
+  "party-checks.field.checkedAt": "チェック日時",
+  "party-checks.field.registerName": "登録簿上の名称",
+  "party-checks.field.registerAddress": "登録簿上の住所",
+  "party-checks.provider.vies": "VIES (EU の付加価値税)",
+  "party-checks.provider.ares": "ARES (チェコの商業登記簿)",
+  "party-checks.result.valid": "有効",
+  "party-checks.result.invalid": "無効",
+  "party-checks.result.unavailable": "応答なし",
+  "party-checks.unavailable.note": "登録簿から応答がありませんでした。後で再度問い合わせます。",
+  "party-checks.erased": "消去された会社",
+  "party-checks.grid.filterBy": "{header}で絞り込み",
+  "party-checks.grid.from": "{header}: 開始",
+  "party-checks.grid.to": "{header}: 終了",
+  "party-checks.grid.columns": "列",
+  "party-checks.grid.any": "すべて",
+};
+
+export default messages;

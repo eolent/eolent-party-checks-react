@@ -1,0 +1,35 @@
+// Dutch texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Party checks",
+  "party-checks.tab": "Controles",
+  "party-checks.title": "Party checks",
+  "party-checks.checkNow": "Nu controleren",
+  "party-checks.none": "Dit bedrijf is nog niet gecontroleerd.",
+  "party-checks.list.none": "Er is nog geen bedrijf gecontroleerd.",
+  "party-checks.empty": "Niets om te tonen",
+  "party-checks.nothingToCheck":
+    "Er is nu niets te controleren: er is geen register ingeschakeld, er is geen register van toepassing op de nummers van dit bedrijf, of het bedrijf is niet actief.",
+  "party-checks.more": "Meer tonen",
+  "party-checks.filter.clear": "Filters wissen",
+  "party-checks.field.company": "Bedrijf",
+  "party-checks.field.provider": "Register",
+  "party-checks.field.result": "Resultaat",
+  "party-checks.field.number": "Nummer",
+  "party-checks.field.checkedAt": "Gecontroleerd",
+  "party-checks.field.registerName": "Naam in het register",
+  "party-checks.field.registerAddress": "Adres in het register",
+  "party-checks.provider.vies": "VIES (btw in de EU)",
+  "party-checks.provider.ares": "ARES (Tsjechisch handelsregister)",
+  "party-checks.result.valid": "Geldig",
+  "party-checks.result.invalid": "Ongeldig",
+  "party-checks.result.unavailable": "Geen antwoord",
+  "party-checks.unavailable.note": "Het register heeft niet geantwoord; er wordt later opnieuw gevraagd.",
+  "party-checks.erased": "Gewist bedrijf",
+  "party-checks.grid.filterBy": "Filteren op {header}",
+  "party-checks.grid.from": "{header}: van",
+  "party-checks.grid.to": "{header}: tot",
+  "party-checks.grid.columns": "Kolommen",
+  "party-checks.grid.any": "Alle",
+};
+
+export default messages;

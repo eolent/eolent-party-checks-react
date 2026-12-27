@@ -18,7 +18,7 @@ import {
 
 const partyChecksClient = createPartyChecksClient(options); // the options of createClient of @eolent/api-client
 registry.register(partyChecksModule());
-catalog.register("party-checks", partyChecksMessages);
+catalog.register("party-checks", { ...partyChecksMessages, ...partyChecksLanguages });
 // around the <Shell>:
 // <PartyChecksClientProvider client={partyChecksClient}>
 //   <CompanySectionsProvider sections={[partyChecksCompanySection]}>
@@ -42,6 +42,7 @@ catalog.register("party-checks", partyChecksMessages);
 - `PartyChecksClientProvider` (function): Gives the screens of the module the client of the backend.
 - `useClient` (function): The client of the nearest provider.
 - `PartyChecksPage` (function): The checks of the tenant, newest first, with a filter on the result.
+- `partyChecksLanguages` (value): The other languages of the Party checks screens, one lazy file each (German, Spanish, French, Italian, Brazilian Portuguese, Polish, Dutch, Slovak, Japanese, Simplified Chinese; machine drafts, unreviewed): register with `catalog.register("party-checks", { ...partyChecksMessages, ...partyChecksLanguages })` and the catalog loads a language when the person chooses it. Needs `@eolent/shell` 0.2.0-alpha.16 or later.
 - `partyChecksMessages` (value): The texts of the screens, by culture; every key starts with `party-checks.`.
 - `partyChecksModule` (function): The frontend module: the route `/party-checks` and its menu entry.
 - `CompanyPartyChecks` (function): The checks of one company, with _Check now_.

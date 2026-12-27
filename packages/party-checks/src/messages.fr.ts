@@ -1,0 +1,35 @@
+// French texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Party checks",
+  "party-checks.tab": "Vérifications",
+  "party-checks.title": "Party checks",
+  "party-checks.checkNow": "Vérifier maintenant",
+  "party-checks.none": "Cette entreprise n’a pas encore été vérifiée.",
+  "party-checks.list.none": "Aucune entreprise n’a encore été vérifiée.",
+  "party-checks.empty": "Rien à afficher",
+  "party-checks.nothingToCheck":
+    "Il n’y a rien à vérifier pour le moment : aucun registre n’est activé, aucun ne s’applique aux numéros de cette entreprise, ou l’entreprise n’est pas active.",
+  "party-checks.more": "Afficher plus",
+  "party-checks.filter.clear": "Effacer les filtres",
+  "party-checks.field.company": "Entreprise",
+  "party-checks.field.provider": "Registre",
+  "party-checks.field.result": "Résultat",
+  "party-checks.field.number": "Numéro",
+  "party-checks.field.checkedAt": "Vérifiée le",
+  "party-checks.field.registerName": "Nom dans le registre",
+  "party-checks.field.registerAddress": "Adresse dans le registre",
+  "party-checks.provider.vies": "VIES (TVA de l’UE)",
+  "party-checks.provider.ares": "ARES (registre tchèque des entreprises)",
+  "party-checks.result.valid": "Valide",
+  "party-checks.result.invalid": "Non valide",
+  "party-checks.result.unavailable": "Aucune réponse",
+  "party-checks.unavailable.note": "Le registre n’a pas répondu ; il sera interrogé de nouveau plus tard.",
+  "party-checks.erased": "Entreprise effacée",
+  "party-checks.grid.filterBy": "Filtrer par {header}",
+  "party-checks.grid.from": "{header} : de",
+  "party-checks.grid.to": "{header} : à",
+  "party-checks.grid.columns": "Colonnes",
+  "party-checks.grid.any": "Tous",
+};
+
+export default messages;
