@@ -1,0 +1,35 @@
+// Slovak texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Kontroly Parties",
+  "party-checks.tab": "Kontroly",
+  "party-checks.title": "Kontroly Parties",
+  "party-checks.checkNow": "Skontrolovať teraz",
+  "party-checks.none": "Táto firma zatiaľ nebola skontrolovaná.",
+  "party-checks.list.none": "Zatiaľ nebola skontrolovaná žiadna firma.",
+  "party-checks.empty": "Nič na zobrazenie",
+  "party-checks.nothingToCheck":
+    "Teraz niet čo kontrolovať: nie je zapnutý žiadny register, žiadny sa nevzťahuje na čísla tejto firmy, alebo firma nie je aktívna.",
+  "party-checks.more": "Zobraziť viac",
+  "party-checks.filter.clear": "Zrušiť filtre",
+  "party-checks.field.company": "Firma",
+  "party-checks.field.provider": "Register",
+  "party-checks.field.result": "Výsledok",
+  "party-checks.field.number": "Číslo",
+  "party-checks.field.checkedAt": "Skontrolované",
+  "party-checks.field.registerName": "Názov v registri",
+  "party-checks.field.registerAddress": "Adresa v registri",
+  "party-checks.provider.vies": "VIES (DPH v EÚ)",
+  "party-checks.provider.ares": "ARES (český obchodný register)",
+  "party-checks.result.valid": "Platné",
+  "party-checks.result.invalid": "Neplatné",
+  "party-checks.result.unavailable": "Bez odpovede",
+  "party-checks.unavailable.note": "Register neodpovedal; opýta sa znova neskôr.",
+  "party-checks.erased": "Vymazaná firma",
+  "party-checks.grid.filterBy": "Filtrovať podľa: {header}",
+  "party-checks.grid.from": "{header}: od",
+  "party-checks.grid.to": "{header}: do",
+  "party-checks.grid.columns": "Stĺpce",
+  "party-checks.grid.any": "Ľubovoľné",
+};
+
+export default messages;

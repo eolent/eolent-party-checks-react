@@ -1,0 +1,35 @@
+// Simplified Chinese texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Party checks",
+  "party-checks.tab": "检查",
+  "party-checks.title": "Party checks",
+  "party-checks.checkNow": "立即检查",
+  "party-checks.none": "尚未检查过此公司。",
+  "party-checks.list.none": "尚未检查过任何公司。",
+  "party-checks.empty": "没有可显示的内容",
+  "party-checks.nothingToCheck":
+    "目前无需检查：没有启用任何登记簿，没有适用于该公司编号的登记簿，或者该公司未启用。",
+  "party-checks.more": "显示更多",
+  "party-checks.filter.clear": "清除筛选器",
+  "party-checks.field.company": "公司",
+  "party-checks.field.provider": "登记簿",
+  "party-checks.field.result": "结果",
+  "party-checks.field.number": "编号",
+  "party-checks.field.checkedAt": "检查时间",
+  "party-checks.field.registerName": "登记簿中的名称",
+  "party-checks.field.registerAddress": "登记簿中的地址",
+  "party-checks.provider.vies": "VIES（欧盟增值税）",
+  "party-checks.provider.ares": "ARES（捷克商业登记簿）",
+  "party-checks.result.valid": "有效",
+  "party-checks.result.invalid": "无效",
+  "party-checks.result.unavailable": "无应答",
+  "party-checks.unavailable.note": "登记簿没有应答，稍后会再次查询。",
+  "party-checks.erased": "已清除的公司",
+  "party-checks.grid.filterBy": "按{header}筛选",
+  "party-checks.grid.from": "{header}：从",
+  "party-checks.grid.to": "{header}：到",
+  "party-checks.grid.columns": "列",
+  "party-checks.grid.any": "全部",
+};
+
+export default messages;

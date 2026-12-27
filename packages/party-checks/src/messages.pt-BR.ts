@@ -1,0 +1,35 @@
+// Brazilian Portuguese texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Verificações de partes",
+  "party-checks.tab": "Verificações",
+  "party-checks.title": "Verificações de partes",
+  "party-checks.checkNow": "Verificar agora",
+  "party-checks.none": "Esta empresa ainda não foi verificada.",
+  "party-checks.list.none": "Nenhuma empresa foi verificada ainda.",
+  "party-checks.empty": "Nada a exibir",
+  "party-checks.nothingToCheck":
+    "Não há nada a verificar agora: nenhum cadastro está ativado, nenhum se aplica aos números desta empresa, ou a empresa não está ativa.",
+  "party-checks.more": "Mostrar mais",
+  "party-checks.filter.clear": "Limpar filtros",
+  "party-checks.field.company": "Empresa",
+  "party-checks.field.provider": "Cadastro",
+  "party-checks.field.result": "Resultado",
+  "party-checks.field.number": "Número",
+  "party-checks.field.checkedAt": "Verificada em",
+  "party-checks.field.registerName": "Nome no cadastro",
+  "party-checks.field.registerAddress": "Endereço no cadastro",
+  "party-checks.provider.vies": "VIES (IVA da UE)",
+  "party-checks.provider.ares": "ARES (cadastro empresarial tcheco)",
+  "party-checks.result.valid": "Válido",
+  "party-checks.result.invalid": "Inválido",
+  "party-checks.result.unavailable": "Sem resposta",
+  "party-checks.unavailable.note": "O cadastro não respondeu; a consulta será repetida mais tarde.",
+  "party-checks.erased": "Empresa apagada",
+  "party-checks.grid.filterBy": "Filtrar por {header}",
+  "party-checks.grid.from": "{header}: de",
+  "party-checks.grid.to": "{header}: até",
+  "party-checks.grid.columns": "Colunas",
+  "party-checks.grid.any": "Qualquer",
+};
+
+export default messages;

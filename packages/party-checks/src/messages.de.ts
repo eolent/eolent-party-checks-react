@@ -1,0 +1,35 @@
+// German texts: machine draft, unreviewed (see docs/languages.md in eolent/eolent).
+const messages: Readonly<Record<string, string>> = {
+  "party-checks.menu.checks": "Party checks",
+  "party-checks.tab": "Prüfungen",
+  "party-checks.title": "Party checks",
+  "party-checks.checkNow": "Jetzt prüfen",
+  "party-checks.none": "Dieses Unternehmen wurde noch nicht geprüft.",
+  "party-checks.list.none": "Noch kein Unternehmen wurde geprüft.",
+  "party-checks.empty": "Nichts anzuzeigen",
+  "party-checks.nothingToCheck":
+    "Es gibt derzeit nichts zu prüfen: Kein Register ist eingeschaltet, keines betrifft die Nummern dieses Unternehmens, oder das Unternehmen ist nicht aktiv.",
+  "party-checks.more": "Mehr anzeigen",
+  "party-checks.filter.clear": "Filter zurücksetzen",
+  "party-checks.field.company": "Unternehmen",
+  "party-checks.field.provider": "Register",
+  "party-checks.field.result": "Ergebnis",
+  "party-checks.field.number": "Nummer",
+  "party-checks.field.checkedAt": "Geprüft",
+  "party-checks.field.registerName": "Name im Register",
+  "party-checks.field.registerAddress": "Adresse im Register",
+  "party-checks.provider.vies": "VIES (EU-Umsatzsteuer)",
+  "party-checks.provider.ares": "ARES (tschechisches Handelsregister)",
+  "party-checks.result.valid": "Gültig",
+  "party-checks.result.invalid": "Ungültig",
+  "party-checks.result.unavailable": "Keine Antwort",
+  "party-checks.unavailable.note": "Das Register hat nicht geantwortet; es wird später erneut gefragt.",
+  "party-checks.erased": "Gelöschtes Unternehmen",
+  "party-checks.grid.filterBy": "Filtern nach {header}",
+  "party-checks.grid.from": "{header}: von",
+  "party-checks.grid.to": "{header}: bis",
+  "party-checks.grid.columns": "Spalten",
+  "party-checks.grid.any": "Beliebig",
+};
+
+export default messages;
