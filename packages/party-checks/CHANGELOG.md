@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.2.0-alpha.20
+
+**Upgrade from `0.2.0-alpha.19`:** raise `@eolent/party-checks` to `0.2.0-alpha.20`, and use it with the backend `Eolent.PartyChecks` `0.2.0-alpha.20`. The package is built and tested against the kit `0.2.0-alpha.20` (`@eolent/api-client`, `@eolent/core`, `@eolent/shell`, `@eolent/ui`), one version for all of Eolent (hub ADR 0024); the peer ranges are unchanged.
+
+- Released with every kit release at the kit's version; no change to the screens or the exports in this release.
+- Nothing has been merged to the main branch since `0.2.0-alpha.19` apart from this release.
+- The lock file follows the kit's `0.2.0-alpha.20`; no other package in it changed.
+
 ## 0.2.0-alpha.19
 
 **Upgrade from `0.2.0-alpha.18`:** raise `@eolent/party-checks` to `0.2.0-alpha.19`, and use it with the backend `Eolent.PartyChecks` `0.2.0-alpha.19`. The package is built and tested against the kit `0.2.0-alpha.19` (`@eolent/api-client`, `@eolent/core`, `@eolent/shell`, `@eolent/ui`), one version for all of Eolent (hub ADR 0024); the peer ranges are unchanged.
